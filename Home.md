@@ -12,6 +12,7 @@ Cognition.run makes use of the [JSpsych](https://www.jspsych.org/7.3/) library t
 1. The [canvas-keyboard-response](https://www.jspsych.org/7.3/plugins/canvas-keyboard-response/) to draw the stimuli and take in responses from a keyboard.
 2. The [survey-likert] (https://www.jspsych.org/7.3/plugins/survey-likert/) and multi response for questionaires.
 3. and the [survey html form](https://www.jspsych.org/7.3/plugins/survey-html-form/) for concent
+4. Look around minute 7 for automatic subject numbers or assigning conditions [video](https://www.youtube.com/watch?v=O628dNA7WCc)
 
 ## Data Analysis
 
